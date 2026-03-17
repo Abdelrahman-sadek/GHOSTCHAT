@@ -1,18 +1,18 @@
-![GHOSTCHAT Banner](generated_images/ghostchat_banner_1.png)
+![GHOSTCHAT Banner](img/ghostchat_banner_1.png)
 
 ### *The invisible messenger. Your conversations exist only between you and your peer.*
 
 
 
 
-[![Stars](https://img.shields.io/github/stars/yourusername/ghostchat?style=for-the-badge&logo=github&color=58a6ff&labelColor=0d1117)](https://github.com/yourusername/ghostchat/stargazers)
-[![Forks](https://img.shields.io/github/forks/yourusername/ghostchat?style=for-the-badge&logo=github&color=8b949e&labelColor=0d1117)](https://github.com/yourusername/ghostchat/network)
+[![Stars](https://img.shields.io/github/stars/Abdelrahman-sadek/GHOSTCHAT?style=for-the-badge&logo=github&color=58a6ff&labelColor=0d1117)](https://github.com/Abdelrahman-sadek/GHOSTCHAT/stargazers)
+[![Forks](https://img.shields.io/github/forks/Abdelrahman-sadek/GHOSTCHAT?style=for-the-badge&logo=github&color=8b949e&labelColor=0d1117)](https://github.com/Abdelrahman-sadek/GHOSTCHAT/network)
 [![WebRTC](https://img.shields.io/badge/WebRTC-DataChannels-orange?style=for-the-badge&logo=webrtc&logoColor=white&labelColor=0d1117)](https://webrtc.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react&logoColor=61dafb&labelColor=0d1117)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117)](https://typescriptlang.org)
 [![AES-GCM-256](https://img.shields.io/badge/Encryption-AES--GCM--256-22c55e?style=for-the-badge&logo=letsencrypt&logoColor=white&labelColor=0d1117)](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto)
 [![No Tracking](https://img.shields.io/badge/Tracking-ZERO-f85149?style=for-the-badge&logo=adblock&logoColor=white&labelColor=0d1117)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-3fb950?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117)](https://github.com/yourusername/ghostchat/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-3fb950?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117)](https://github.com/Abdelrahman-sadek/GHOSTCHAT/pulls)
 
 
 
@@ -61,7 +61,7 @@
 
 ## 🔐 Security Model
 
-![GHOSTCHAT Security Layers](generated_images/ghostchat_security_layers_1.png)
+![GHOSTCHAT Security Layers](img/ghostchat_security_layers_1.png)
 
 ### 🛡️ Threat Model
 
@@ -77,7 +77,7 @@
 
 ## 🏗️ Architecture
 
-![GHOSTCHAT Architecture](generated_images/ghostchat_architecture_1.png)
+![GHOSTCHAT Architecture](img/ghostchat_architecture_1.png)
 
 ---
 
@@ -163,8 +163,8 @@ flowchart LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/ghostchat-p2p.git
-cd ghostchat-p2p
+git clone https://github.com/Abdelrahman-sadek/GHOSTCHAT.git
+cd GHOSTCHAT
 ```
 
 ```bash
@@ -202,7 +202,7 @@ Step 3 ─── Start chatting! 💬
 ## 📁 Project Structure
 
 ```
-ghostchat-p2p/
+ghostchat/
 │
 ├── 📂 client/                  # React + Vite frontend
 │   └── 📂 src/
@@ -265,7 +265,7 @@ git push origin feat/your-amazing-feature
 
 **Ways to support the project:**
 - ⭐ **Star this repo** — it helps more than you think!
-- 🐛 **Report bugs** via [Issues](https://github.com/yourusername/ghostchat/issues)
+- 🐛 **Report bugs** via [Issues](https://github.com/Abdelrahman-sadek/GHOSTCHAT/issues)
 - 💡 **Suggest features** or improvements
 - 🔀 **Submit PRs** for fixes or enhancements
 
@@ -287,6 +287,6 @@ See LICENSE file for full text.
 
 
 
-![GhostChat Footer](generated_images/ghostchat_footer_1.png)
+![GhostChat Footer](img/ghostchat_footer_1.png)
 
 **[⬆ Back to top](#)**
